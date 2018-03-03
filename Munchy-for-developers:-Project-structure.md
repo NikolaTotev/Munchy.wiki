@@ -1,1 +1,1 @@
-s
+# Munchy API
