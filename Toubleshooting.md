@@ -1,3 +1,5 @@
+# English
+
 # 1. Introduction
 Just like any program Munchy© isn't perfect and issues may always arise, that's why this page exists. Here you can find information about all known errors and how to fix them. 
 
