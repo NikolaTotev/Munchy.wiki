@@ -8,6 +8,9 @@ Errors in Munchy© have codes, just scroll through the "Error code" list and you
 Don't be frightened by the look of this, error codes in Munchy© are abbreviations of problems. The code above is translated like this: ERR = Error, 
 RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now ready to fix any error!
 
+# Where do I find the files? 
+All the data files regarding the following errors can be found here: https://github.com/NikolaTotev/MunchyDataFiles. All you have to do is to download the file and follow the instructions below.
+
 # Error List
 
 ## ERR-IMGFM - Error - Image File Missing. The image folder that contains the recipe images seems to have been deleted.
@@ -15,8 +18,8 @@ RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now read
 1. Make sure the program is closed.
 2. Press WINDOWS KEY + R > Type %appdata% into the TextBox > Press ENTER.
 3. Locate the "Munchy" folder and open it. 
-4. From the ZIP file, you downloaded when downloading the application locate the "Trouble Pack" folder.
-5. From the "Trouble Pack" folder find the "Images" folder and copy it.
+4. From the ZIP file, you downloaded locate the "Images" folder.
+5. Copy the folder.
 6. In the "Munchy" folder paste in the "Images" folder. 
 7. Close the folder and restart the program.
 
@@ -25,8 +28,8 @@ RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now read
 1. Make sure the program is closed.
 2. Press WINDOWS KEY + R > Type %appdata% into the TextBox > Press ENTER.
 3. Locate the "Munchy" folder and open it. 
-4. From the ZIP file, you downloaded when downloading the application locate the "Trouble Pack" folder.
-5. From the "Trouble Pack" folder find the "Recipes.json" and "FoodData.json" files and copy them.
+4. From the ZIP file, you downloaded locate "Recipes.json" and "FoodData.json".
+5. Copy both files.
 6. In the "Munchy" folder paste in the "Recipes.json" and "FoodData.json" files. 
 7. Close the folder and restart the program.
 
@@ -35,5 +38,13 @@ RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now read
 Като всяка програма Munchy не е перфекта и могат да възникнат проблеми, затова съществува тази страница. Тука може да намерите цялата информация която е нужна за справяне с често срещаните проблеми.
 
 # Как да намерия грешката която търся?
-Грешките в Munchy имат кодове просто потърсете съответния код на тази страница и лесно ще го намерите. Кода може да бъде намерен след думата "ГРЕШКА" и изглежда така: "ERR-RFOSM" 
+Грешките в Munchy имат кодове просто потърсете съответния код на тази страница и лесно ще го намерите. Кода може да бъде намерен след думата "ГРЕШКА" и изглежда така: "ERR-RFOSM". Не се плашете от тези кодове, всички те са скъращения на съответния проблем. В този случай кода означава:  ЕРРОР - RFOSM = Recipe File On Start Missing. С други думи файла с рецепти липсва и трябва да бъде въстановен. Сега като знаете всичко това вие сте готови да се справите с всеки проблем!
+
+# Списък с грешки
+
+## ERR-IMGFM - Error - Image File Missing.
+
+
+
+
 
