@@ -1,12 +1,12 @@
 # English
 
 # 1. Introduction
-Just like any program Munchy© isn't perfect and issues may always arise, that's why this page exists. Here you can find information about all known errors and how to fix them. 
+Just like any program Munchy© isn't perfect and issues may always arise, that's why this page exists. Here you can find information about all common errors and how to fix them.
 
 # How do I find the error I'm looking for?
-Errors in Munchy© have codes, just scroll through the "Error code" list which is alphabetical order and you can easily find the error code. You can find the error code right after the word "ERROR" in the error message box. This is an example error: "ERR-RFOSM". 
+Errors in Munchy© have codes, just scroll through the "Error code" list and you can easily find it. The error code can be found right after the word "ERROR" in the error message box. This is an example error: "ERR-RFOSM". 
 Don't be frightened by the look of this, error codes in Munchy© are abbreviations of problems. The code above is translated like this: ERR = Error, 
-RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now ready to face and fix any error!
+RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now ready to fix any error!
 
 # Error List
 
@@ -29,3 +29,11 @@ RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now read
 5. From the "Trouble Pack" folder find the "Recipes.json" and "FoodData.json" files and copy them.
 6. In the "Munchy" folder paste in the "Recipes.json" and "FoodData.json" files. 
 7. Close the folder and restart the program.
+
+# Bulgarian
+# 1. Въведение
+Като всяка програма Munchy не е перфекта и могат да възникнат проблеми, затова съществува тази страница. Тука може да намерите цялата информация която е нужна за справяне с често срещаните проблеми.
+
+# Как да намерия грешката която търся?
+Грешките в Munchy имат кодове просто потърсете съответния код на тази страница и лесно ще го намерите. Кода може да бъде намерен след думата "ГРЕШКА" и изглежда така: "ERR-RFOSM" 
+
