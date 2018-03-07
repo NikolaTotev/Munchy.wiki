@@ -42,7 +42,15 @@ All the data files regarding the following errors can be found here: https://git
 
 # Списък с грешки
 
-## ERR-IMGFM - Error - Image File Missing.
+## ERR-IMGFM - Error - Image File Missing. Липсва файла със снимки, или някоя от снимките в него
+### Как да го оправите: 
+1. Проверете дали програмата е затворена.
+2. Натиснете WINDOWS KEY + R > Напишете %appdata% в кутията за текст > и натиснете ENTER.
+3. Намерете пакпата "Munchy" и я отворете. 
+4. От .zip файила, който свалихта намеретие папката "Images".
+5. Копирайте папката.
+6. В пакпата "Munchy" CTRL+V и папката "Images" трябва да е вътре. 
+7. Затворете прозореца и рестартирайте програмата.
 
 
 
