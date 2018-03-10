@@ -6,7 +6,7 @@ Follow these steps to install "Munchy©" and how to use it.
 ## 1. Setting up your program.
 1. Go to the "Code" tab of the Github repository.
     
-2. Click the green "Clone or Download" button. Click the "Download ZIP" option.
+2. Go to the following link and download  the .zip file. https://github.com/CaliforniumSoftware/Munchy-App
 
 3. Once the download is complete, locate the downloaded folder. Right click and press "Extract All".
 
@@ -30,3 +30,16 @@ Follow these steps to install "Munchy©" and how to use it.
 
 ## 3. Summary
 Now you know the basics of the program and you are ready to use it! If you happen to encounter any issues or errors be sure to visit the "Troubleshooting" page for fully documented fix options.
+
+# Въведение
+Следвайте следните стъпки за да инсталирате приложението Munchy.
+
+## 1. Инсталиране на програмата 
+    
+1. Отидете до следния линк и свалете .zip файла https://github.com/CaliforniumSoftware/Munchy-App
+
+2. Когато файла е свален отворете го и натиснете "Extract All".
+
+3. След като файла е разархивиран намерете "setup.exe" и следвайте инструкциите за инсталация.
+
+4. Когато програмате е инсталирана вие сте готови да я ползвате! Ако възникнат проблеми моля посетете сайта за поддръжка:
