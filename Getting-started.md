@@ -4,16 +4,15 @@
 Follow these steps to install "Munchy©" and how to use it.
 
 ## 1. Setting up your program.
-1. Go to the "Code" tab of the Github repository.
     
-2. Go to the following link and download  the .zip file. https://github.com/CaliforniumSoftware/Munchy-App
+1. Go to the following link and download  the .zip file. https://github.com/CaliforniumSoftware/Munchy-App
 
-3. Once the download is complete, locate the downloaded folder. Right click and press "Extract All".
+2. Once the download is complete, locate the downloaded folder. Right click and press "Extract All".
 
-4. After the folder is extracted, in the extracted folder locate the "Setup.exe" item. Double click it and follow 
+3. After the folder is extracted, in the extracted folder locate the "Setup.exe" item. Double click it and follow 
           the installation wizard.
 
-5. Once the installation is complete you are ready to use your program! To find it just press the windows key to 
+4. Once the installation is complete you are ready to use your program! To find it just press the windows key to 
           search it in the Program Menu or check your desktop, a shortcut to the application can be found here. If any problems occur please visit the support page: https://github.com/NikolaTotev/Munchy/wiki/Toubleshooting
  
 
