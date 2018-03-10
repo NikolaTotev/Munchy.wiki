@@ -14,7 +14,7 @@ Follow these steps to install "Munchy©" and how to use it.
           the installation wizard.
 
 5. Once the installation is complete you are ready to use your program! To find it just press the windows key to 
-          search it in the Program Menu or check your desktop, a shortcut to the application can be found here.
+          search it in the Program Menu or check your desktop, a shortcut to the application can be found here. If any problems occur please visit the support page: https://github.com/NikolaTotev/Munchy/wiki/Toubleshooting
  
 
 ## 2. Using the application
@@ -42,4 +42,4 @@ Now you know the basics of the program and you are ready to use it! If you happe
 
 3. След като файла е разархивиран намерете "setup.exe" и следвайте инструкциите за инсталация.
 
-4. Когато програмате е инсталирана вие сте готови да я ползвате! Ако възникнат проблеми моля посетете сайта за поддръжка:
+4. Когато програмате е инсталирана вие сте готови да я ползвате! Ако възникнат проблеми моля посетете сайта за поддръжка: https://github.com/NikolaTotev/Munchy/wiki/Toubleshooting
