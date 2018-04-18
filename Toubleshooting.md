@@ -1,5 +1,7 @@
 # English
 
+## This trouble shooting guide is valid for Munchy Desktop v.1. Munchy Desktop v.2 is currently in development and will be available by the end of April.
+
 # 1. Introduction
 Just like any program Munchy© isn't perfect and issues may always arise, that's why this page exists. Here you can find information about all common errors and how to fix them.
 
